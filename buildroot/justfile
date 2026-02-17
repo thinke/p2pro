@@ -1,0 +1,5 @@
+build:
+    #!/bin/bash
+    docker build -t vendor:latest -f vendor.dockerfile .
+    docker run --rm -it -v $(pwd)/vendorsdk:/workspace:z -w /workspace vendor:latest /bin/bash
+

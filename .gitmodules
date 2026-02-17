@@ -1,0 +1,3 @@
+[submodule "buildroot/vendorsdk"]
+	path = buildroot/vendorsdk
+	url = https://github.com/thinke/armsom-p2pro-bsp
